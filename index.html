@@ -1,0 +1,1624 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO Meta Tags -->
+    <title>TT's Coffee & Bistro | Rooftop Lounge, Artisanal Coffee, Pasta & Bistro in Baranga, Madhupur</title>
+    <meta name="title" content="TT's Coffee & Bistro | Rooftop Lounge, Artisanal Coffee, Pasta & Bistro in Baranga, Madhupur" />
+    <meta name="description" content="Visit TT's Coffee & Bistro at CRMP+43F, Rd, Madhubana, Baranga, Madhupur, Odisha 754005. Rated 4.8★ (1,783 reviews). Artisanal Frappes, Rooftop Seating, Live Music, Burgers, Pasta, Starters & Biryani. Open till 12 AM." />
+    <meta name="keywords" content="TT's Coffee & Bistro, Baranga cafe, Madhupur bistro, Cuttack rooftop cafe, coffee frappe, pasta, burgers, live music restaurant Odisha" />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="TT's Coffee & Bistro" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="restaurant" />
+    <meta property="og:title" content="TT's Coffee & Bistro — Rooftop Lounge, Artisanal Coffee & Fine Bistro" />
+    <meta property="og:description" content="Cozy family restaurant & rooftop bistro featuring specialty frappes, wood-fired pasta, gourmet burgers, sizzlers, live music, and evening lounge vibes till 12 AM." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80" />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#070A12',
+                        charcoal: '#111622',
+                        charcoalLight: '#192030',
+                        champagne: '#F59E0B',
+                        champagneLight: '#FBBF24',
+                        champagneDark: '#D97706',
+                        ivory: '#F8FAFC',
+                        ivoryMuted: '#94A3B8',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'amber-glow': '0 12px 35px -10px rgba(245, 158, 11, 0.28)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Glassmorphism & Scrollbar Styles -->
+    <style>
+        body {
+            background-color: #070A12;
+            color: #F8FAFC;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+        .glass-panel {
+            background: rgba(17, 22, 34, 0.82);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(245, 158, 11, 0.18);
+        }
+        .glass-nav {
+            background: rgba(7, 10, 18, 0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(245, 158, 11, 0.16);
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #070A12;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1E293B;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #F59E0B;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+
+    <!-- JSON-LD Schema Markup for CafeOrCoffeeShop & Restaurant (Google Rich Snippets) -->
+    <script id="seo-schema" type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": ["CafeOrCoffeeShop", "Restaurant"],
+          "@id": "#bistro",
+          "name": "TT's Coffee & Bistro",
+          "description": "Cozy family restaurant and rooftop bistro featuring a welcoming atmosphere with diverse menu offerings including specialty coffee, pasta, burgers, starters, and biryani.",
+          "image": [
+            "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80",
+            "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1200&q=80"
+          ],
+          "telephone": "+919861470629",
+          "priceRange": "₹₹",
+          "servesCuisine": ["Specialty Coffee", "Continental", "Pasta & Pizza", "Burgers", "Chinese", "Biryani"],
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.8",
+            "reviewCount": "1783"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "CRMP+43F, Rd, Madhubana, Baranga",
+            "addressLocality": "Madhupur",
+            "addressRegion": "Odisha",
+            "postalCode": "754005",
+            "addressCountry": "IN"
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+              "opens": "10:00",
+              "closes": "23:59"
+            }
+          ],
+          "amenityFeature": [
+            { "@type": "LocationFeatureSpecification", "name": "Rooftop & Outdoor Seating", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Live Music", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Free Wi-Fi", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Wheelchair-Accessible Entrance & Parking", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Private Dining Room", "value": true }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="antialiased selection:bg-champagne selection:text-obsidian">
+
+    <!-- ===================================================================== -->
+    <!-- STICKY GLASSMORPHIC NAVBAR                                            -->
+    <!-- ===================================================================== -->
+    <header class="fixed top-0 inset-x-0 z-40 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Identity -->
+                <a href="#home" class="flex items-center gap-3.5 group">
+                    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-champagne to-champagneDark flex items-center justify-center text-obsidian shadow-amber-glow group-hover:scale-105 transition-transform">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/></svg>
+                    </div>
+                    <div>
+                        <span id="nav-property-name" class="font-serif text-xl sm:text-2xl font-bold tracking-wide text-ivory block leading-none">
+                            TT's Coffee & Bistro
+                        </span>
+                        <span class="text-[10px] uppercase tracking-[0.24em] text-champagne font-semibold mt-1 block">
+                            Rooftop Lounge • Baranga
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-ivoryMuted">
+                    <a href="#signatures" class="hover:text-champagne transition-colors">Chef's Signatures</a>
+                    <a href="#bistro-menu" class="hover:text-champagne transition-colors">Full Menu (49)</a>
+                    <a href="#vip-table" class="hover:text-champagne transition-colors">Rooftop Booking</a>
+                    <a href="#amenities" class="hover:text-champagne transition-colors">Vibe & Live Music</a>
+                    <a href="#reviews" class="hover:text-champagne transition-colors">Reviews (4.8★)</a>
+                    <a href="#location" class="hover:text-champagne transition-colors">Location</a>
+                </nav>
+
+                <!-- Right Actions: Cart Drawer + Reserve Table + Mobile Drawer -->
+                <div class="flex items-center gap-2.5 sm:gap-3">
+                    <button id="open-cart-btn" type="button" aria-label="Open Pre-Order Cart"
+                        class="relative inline-flex items-center gap-2 bg-charcoal hover:bg-charcoalLight text-ivory border border-champagne/30 px-3.5 sm:px-4 py-2.5 rounded-2xl transition-all">
+                        <svg class="w-4 h-4 text-champagne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                        <span class="hidden md:inline text-xs font-semibold">Order</span>
+                        <span id="cart-badge-count" class="bg-champagne text-obsidian text-[11px] font-bold px-2 py-0.5 rounded-full">0</span>
+                    </button>
+
+                    <a href="#vip-table"
+                        class="hidden sm:inline-flex items-center gap-2 bg-champagne hover:bg-champagneLight text-obsidian font-bold text-xs sm:text-sm px-5 py-2.5 rounded-2xl shadow-amber-glow transition-all">
+                        <span>Reserve Table</span>
+                    </a>
+
+                    <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu"
+                        class="lg:hidden w-11 h-11 rounded-2xl bg-charcoal border border-champagne/25 flex items-center justify-center text-ivory hover:text-champagne transition-colors">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-drawer" class="hidden lg:hidden bg-obsidian/95 backdrop-blur-xl border-b border-champagne/20 px-4 pt-3 pb-6 space-y-2">
+            <a href="#signatures" class="mobile-nav-link flex items-center gap-3 px-4 py-3 rounded-xl text-base font-medium text-ivory hover:bg-charcoal hover:text-champagne transition-colors">
+                Chef's Signatures & Experiences
+            </a>
+            <a href="#bistro-menu" class="mobile-nav-link flex items-center gap-3 px-4 py-3 rounded-xl text-base font-medium text-ivory hover:bg-charcoal hover:text-champagne transition-colors">
+                Full Bistro & Coffee Menu (49 Items)
+            </a>
+            <a href="#vip-table" class="mobile-nav-link flex items-center gap-3 px-4 py-3 rounded-xl text-base font-medium text-ivory hover:bg-charcoal hover:text-champagne transition-colors">
+                Reserve Rooftop / Bistro Table
+            </a>
+            <a href="#amenities" class="mobile-nav-link flex items-center gap-3 px-4 py-3 rounded-xl text-base font-medium text-ivory hover:bg-charcoal hover:text-champagne transition-colors">
+                Vibe, Live Music & Gallery
+            </a>
+            <a href="#location" class="mobile-nav-link flex items-center gap-3 px-4 py-3 rounded-xl text-base font-medium text-ivory hover:bg-charcoal hover:text-champagne transition-colors">
+                Location & Hours (Open till 12 AM)
+            </a>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- 1. HERO SECTION & FLOATING QUICK TABLE AVAILABILITY BAR               -->
+    <!-- ===================================================================== -->
+    <section id="home" class="relative min-h-screen flex flex-col justify-between pt-28 pb-12 overflow-hidden">
+        <!-- Full-Bleed Atmospheric Bistro & Rooftop Visual -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1920&q=85"
+                 alt="TT's Coffee & Bistro Rooftop Lounge and Evening Ambience"
+                 onerror="this.src='https://placehold.co/1920x1080/070A12/F59E0B?text=TT%27s+Coffee+%26+Bistro'"
+                 class="w-full h-full object-cover object-center scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/88 to-obsidian/45"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-obsidian/70"></div>
+        </div>
+
+        <!-- Hero Main Copy -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full my-auto py-8">
+            <div class="max-w-3xl">
+                <!-- Dynamic Bistro Status Badge -->
+                <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full glass-panel mb-6">
+                    <span id="lounge-status-dot" class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span id="lounge-status-text" class="text-xs sm:text-sm font-semibold tracking-wide text-ivory">
+                        TT's Bistro & Rooftop: Open Daily • Until 12:00 AM
+                    </span>
+                    <span class="text-champagne/40">|</span>
+                    <span class="text-xs text-champagne font-bold hidden sm:inline">4.8★ (1,783 Reviews)</span>
+                </div>
+
+                <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold text-ivory leading-[1.06] tracking-tight mb-6">
+                    Artisanal Brews, <br />
+                    <span class="text-champagne italic font-medium">Rooftop Evenings</span> <br />
+                    & Gourmet Bistro.
+                </h1>
+
+                <p id="hero-tagline" class="text-base sm:text-xl text-ivoryMuted leading-relaxed mb-9 max-w-2xl">
+                    Cozy family restaurant & rooftop lounge featuring handcrafted Frappes, Italian Pasta, Chef's Special Golden Burgers, Barbeque Starters, and Live Music at Madhubana, Baranga.
+                </p>
+
+                <!-- Dual Primary CTAs -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                    <a href="#bistro-menu"
+                       class="inline-flex items-center justify-center gap-3 bg-champagne hover:bg-champagneLight text-obsidian font-bold px-8 py-4 rounded-2xl transition-all duration-200 shadow-amber-glow text-base">
+                        <span>Explore Menu & Order</span>
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
+                    <a href="#vip-table"
+                       class="inline-flex items-center justify-center gap-3 glass-panel hover:bg-charcoalLight text-ivory font-semibold px-8 py-4 rounded-2xl transition-all duration-200 text-base">
+                        <span>Reserve Rooftop Table</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Quick Table & Hangout Widget -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full mt-6">
+            <form id="quick-availability-form" class="glass-panel rounded-3xl p-4 sm:p-6 shadow-2xl">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-end">
+                    <div>
+                        <label for="quick-date" class="block text-[11px] font-bold uppercase tracking-wider text-champagne mb-1.5">
+                            Visit Date
+                        </label>
+                        <input id="quick-date" type="date" required
+                            class="w-full bg-obsidian/90 border border-champagne/25 focus:border-champagne rounded-2xl px-3.5 py-3 text-sm text-ivory focus:outline-none [color-scheme:dark]" />
+                    </div>
+
+                    <div>
+                        <label for="quick-time" class="block text-[11px] font-bold uppercase tracking-wider text-champagne mb-1.5">
+                            Preferred Slot
+                        </label>
+                        <select id="quick-time"
+                            class="w-full bg-obsidian/90 border border-champagne/25 focus:border-champagne rounded-2xl px-3.5 py-3 text-sm text-ivory focus:outline-none">
+                            <option value="11:30 AM (Brunch & Coffee)">11:30 AM (Brunch & Coffee)</option>
+                            <option value="02:00 PM (Afternoon Lunch)">02:00 PM (Afternoon Lunch)</option>
+                            <option value="06:30 PM (Sunset Rooftop)">06:30 PM (Sunset Rooftop)</option>
+                            <option value="08:30 PM (Prime Dinner & Live Music)" selected>08:30 PM (Prime Dinner & Music)</option>
+                            <option value="10:00 PM (Late Night Hangout)">10:00 PM (Late Night Hangout)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="quick-guests" class="block text-[11px] font-bold uppercase tracking-wider text-champagne mb-1.5">
+                            Party Size
+                        </label>
+                        <select id="quick-guests"
+                            class="w-full bg-obsidian/90 border border-champagne/25 focus:border-champagne rounded-2xl px-3.5 py-3 text-sm text-ivory focus:outline-none">
+                            <option value="2 Guests" selected>2 Guests (Couple / Duo)</option>
+                            <option value="4 Guests">4 Guests (Friends / Family)</option>
+                            <option value="6 Guests">6 Guests</option>
+                            <option value="8 Guests">8 Guests</option>
+                            <option value="10+ Guests (Celebration)">10+ Guests (Celebration)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="quick-zone" class="block text-[11px] font-bold uppercase tracking-wider text-champagne mb-1.5">
+                            Seating Zone
+                        </label>
+                        <select id="quick-zone"
+                            class="w-full bg-obsidian/90 border border-champagne/25 focus:border-champagne rounded-2xl px-3.5 py-3 text-sm text-ivory focus:outline-none">
+                            <option value="Rooftop Open-Air Deck" selected>Rooftop Open-Air Deck</option>
+                            <option value="Cozy Indoor Bistro">Cozy Indoor Bistro</option>
+                            <option value="Outdoor Garden Patio">Outdoor Garden Patio</option>
+                            <option value="Private Dining Room">Private Dining Room</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <button type="submit"
+                            class="w-full py-3.5 px-5 rounded-2xl bg-champagne hover:bg-champagneLight text-obsidian font-bold text-sm transition-all shadow-amber-glow flex items-center justify-center gap-2">
+                            <span>Hold My Table</span>
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 2. SIGNATURE BISTRO EXPERIENCES                                       -->
+    <!-- ===================================================================== -->
+    <section id="signatures" class="py-20 sm:py-28 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-[0.25em] text-champagne block mb-2">
+                        Curated Culinary Craft
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold text-ivory">
+                        Bistro & Rooftop Highlights
+                    </h2>
+                </div>
+                <p class="text-ivoryMuted text-sm sm:text-base max-w-md">
+                    From velvet-smooth Hazelnut Frappes to Lemon Butter Grilled Fish and Chef's Special Golden Burgers—crafted for lingering conversations.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <article class="glass-panel rounded-3xl overflow-hidden flex flex-col justify-between group hover:border-champagne/50 transition-all duration-300 shadow-xl">
+                    <div>
+                        <div class="relative h-64 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80"
+                                 alt="Artisanal Frappes and Specialty Coffee"
+                                 onerror="this.src='https://placehold.co/800x500/111622/F59E0B?text=Artisanal+Coffee'"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent"></div>
+                            <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-obsidian/85 border border-champagne/40 text-champagne text-xs font-bold">
+                                Barista Bar • ₹149 – ₹169
+                            </span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-serif text-2xl font-bold text-ivory mb-2.5">Signature Frappes & Brews</h3>
+                            <p class="text-xs sm:text-sm text-ivoryMuted leading-relaxed mb-4">
+                                Rich Caramel, Hazelnut, Irish, and Espresso Frappes alongside classic Affogato, Cafe Mocha, and Iced Mocha.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button type="button" onclick="jumpToCategory('Coffee')"
+                            class="w-full py-3.5 rounded-2xl bg-champagne/15 hover:bg-champagne text-champagne hover:text-obsidian border border-champagne/40 font-bold text-sm transition-all">
+                            Browse Coffee Menu (8)
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="glass-panel rounded-3xl overflow-hidden flex flex-col justify-between group hover:border-champagne/50 transition-all duration-300 shadow-xl">
+                    <div>
+                        <div class="relative h-64 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80"
+                                 alt="Barbeque Starters and Lemon Butter Platters"
+                                 onerror="this.src='https://placehold.co/800x500/111622/F59E0B?text=Bistro+Starters'"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent"></div>
+                            <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-obsidian/85 border border-champagne/40 text-champagne text-xs font-bold">
+                                Grill & Barbeque • ₹229 – ₹419
+                            </span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-serif text-2xl font-bold text-ivory mb-2.5">Barbeque & Lemon Butter Platters</h3>
+                            <p class="text-xs sm:text-sm text-ivoryMuted leading-relaxed mb-4">
+                                Flame-kissed Prawns, Fish, Chicken & Paneer Barbeque alongside Grilled Fish & Paneer in velvety Lemon Butter Sauce.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button type="button" onclick="jumpToCategory('Starters')"
+                            class="w-full py-3.5 rounded-2xl bg-champagne/15 hover:bg-champagne text-champagne hover:text-obsidian border border-champagne/40 font-bold text-sm transition-all">
+                            Browse Starters (12)
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="glass-panel rounded-3xl overflow-hidden flex flex-col justify-between group hover:border-champagne/50 transition-all duration-300 shadow-xl">
+                    <div>
+                        <div class="relative h-64 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80"
+                                 alt="Chef Special Golden Burgers and Italian Pasta"
+                                 onerror="this.src='https://placehold.co/800x500/111622/F59E0B?text=Pasta+%26+Burgers'"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent"></div>
+                            <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-obsidian/85 border border-champagne/40 text-champagne text-xs font-bold">
+                                Continental • ₹99 – ₹349
+                            </span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-serif text-2xl font-bold text-ivory mb-2.5">Italian Pasta & Golden Burgers</h3>
+                            <p class="text-xs sm:text-sm text-ivoryMuted leading-relaxed mb-4">
+                                Spaghetti Aglio e Olio, Lasaniya Pasta, Veg Au Gratin, and our signature Chef's Special Veg TT's Golden Burger.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button type="button" onclick="jumpToCategory('Pizza and Pasta')"
+                            class="w-full py-3.5 rounded-2xl bg-champagne/15 hover:bg-champagne text-champagne hover:text-obsidian border border-champagne/40 font-bold text-sm transition-all">
+                            Browse Pasta & Burgers
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. FULL BISTRO MENU + ROOFTOP TABLE RESERVATION                       -->
+    <!-- ===================================================================== -->
+    <section id="bistro-menu" class="py-20 sm:py-28 bg-charcoal/45 border-y border-champagne/15 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-[0.25em] text-champagne block mb-2">
+                        Complete Digital Menu • 9 Curated Categories
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold text-ivory">
+                        TT's Coffee & Bistro Menu
+                    </h2>
+                </div>
+                <p class="text-ivoryMuted text-sm sm:text-base max-w-md">
+                    Order directly to your rooftop table, schedule takeaway, or book drive-through pickup via WhatsApp.
+                </p>
+            </div>
+
+            <!-- Filter Bar: Category Tabs + Search + Veg Filter -->
+            <div class="glass-panel rounded-3xl p-4 sm:p-5 mb-10 space-y-4">
+                <div id="bar-category-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+                    <!-- Rendered by JS -->
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 pt-3 border-t border-champagne/15">
+                    <div class="relative flex-1 max-w-md">
+                        <svg class="w-4 h-4 absolute left-4 top-1/2 -translate-y-1/2 text-ivoryMuted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                        <input id="bar-search-input" type="text" placeholder="Search frappe, pasta, burger, barbeque, noodles, salad..."
+                            class="w-full bg-obsidian/90 border border-champagne/25 focus:border-champagne rounded-2xl pl-10 pr-4 py-2.5 text-sm text-ivory placeholder-ivoryMuted/60 focus:outline-none" />
+                    </div>
+
+                    <div class="flex items-center justify-between sm:justify-end gap-3">
+                        <span id="menu-results-counter" class="text-xs text-ivoryMuted">Showing items</span>
+                        <button id="bar-veg-toggle" type="button"
+                            class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-2xl border border-champagne/25 bg-obsidian/90 text-sm font-medium text-ivoryMuted hover:text-ivory transition-colors">
+                            <span class="w-4 h-4 rounded-sm border border-emerald-500 flex items-center justify-center">
+                                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                            </span>
+                            <span>Veg Only</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu Grid -->
+            <div id="bar-menu-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Rendered immediately by JS -->
+            </div>
+
+            <!-- ROOFTOP & BISTRO TABLE RESERVATION FORM -->
+            <div id="vip-table" class="mt-20 pt-14 border-t border-champagne/15">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <!-- Left Editorial -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <span class="text-xs font-bold uppercase tracking-[0.25em] text-champagne block">
+                            Priority Rooftop & Bistro Access
+                        </span>
+                        <h3 class="font-serif text-3xl sm:text-5xl font-bold text-ivory leading-tight">
+                            Reserve Your Rooftop or Bistro Table
+                        </h3>
+                        <p class="text-ivoryMuted text-base leading-relaxed">
+                            Peak evenings from 5:00 PM to 11:00 PM fill fast with live music and weekend groups. Lock in your favorite rooftop deck or cozy indoor corner in advance.
+                        </p>
+
+                        <div class="space-y-4 pt-2">
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-champagne/15 border border-champagne/30 flex items-center justify-center text-champagne shrink-0 font-bold">
+                                    01
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-ivory text-sm">Rooftop Open-Air Deck</h4>
+                                    <p class="text-xs text-ivoryMuted mt-1">Breezy evening seating under warm ambient lights with live acoustic & lounge music.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-champagne/15 border border-champagne/30 flex items-center justify-center text-champagne shrink-0 font-bold">
+                                    02
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-ivory text-sm">Cozy Indoor Bistro & Private Dining</h4>
+                                    <p class="text-xs text-ivoryMuted mt-1">Air-conditioned comfort ideal for romantic dates, university hangouts, and family dinners.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Table Form -->
+                    <div class="lg:col-span-7">
+                        <form id="vip-table-form" class="glass-panel rounded-3xl p-6 sm:p-10 shadow-2xl space-y-6">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="vip-name" class="block text-xs font-semibold uppercase tracking-wider text-ivoryMuted mb-2">
+                                        Guest Name *
+                                    </label>
+                                    <input id="vip-name" type="text" required placeholder="e.g., Satyabrata Swain"
+                                        class="w-full bg-obsidian/90 border border-champagne/25 focus:border-champagne rounded-2xl px-4 py-3 text-sm text-ivory placeholder-ivoryMuted/50 focus:outline-none" />
+                                </div>
+
+                                <div>
+                                    <label for="vip-phone" class="block text-xs font-semibold uppercase tracking-wider text-ivoryMuted mb-2">
+                                        Phone / WhatsApp *
+                                    </label>
+                                    <input id="vip-phone" type="tel" required placeholder="+91 98614 70629"
+                                        class="w-full bg-obsidian/90 border border-champagne/25 focus:border-champagne rounded-2xl px-4 py-3 text-sm text-ivory placeholder-ivoryMuted/50 focus:outline-none" />
+                                </div>
+
+                                <div>
+                                    <label for="vip-date" class="block text-xs font-semibold uppercase tracking-wider text-ivoryMuted mb-2">
+                                        Date *
+                                    </label>
+                                    <input id="vip-date" type="date" required
+                                        class="w-full bg-obsidian/90 border border-champagne/25 focus:border-champagne rounded-2xl px-4 py-3 text-sm text-ivory focus:outline-none [color-scheme:dark]" />
+                                </div>
+
+                                <div>
+                                    <label for="vip-time" class="block text-xs font-semibold uppercase tracking-wider text-ivoryMuted mb-2">
+                                        Arrival Slot *
+                                    </label>
+                                    <select id="vip-time" required
+                                        class="w-full bg-obsidian/90 border border-champagne/25 focus:border-champagne rounded-2xl px-4 py-3 text-sm text-ivory focus:outline-none">
+                                        <option value="11:30 AM (Brunch & Coffee)">11:30 AM (Brunch & Coffee)</option>
+                                        <option value="02:00 PM (Afternoon Lunch)">02:00 PM (Afternoon Lunch)</option>
+                                        <option value="06:30 PM (Sunset Rooftop)">06:30 PM (Sunset Rooftop)</option>
+                                        <option value="08:30 PM (Prime Dinner & Live Music)" selected>08:30 PM (Prime Dinner & Music)</option>
+                                        <option value="10:00 PM (Late Night Hangout)">10:00 PM (Late Night Hangout)</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="vip-guests" class="block text-xs font-semibold uppercase tracking-wider text-ivoryMuted mb-2">
+                                        Party Size (2–12 Guests) *
+                                    </label>
+                                    <select id="vip-guests" required
+                                        class="w-full bg-obsidian/90 border border-champagne/25 focus:border-champagne rounded-2xl px-4 py-3 text-sm text-ivory focus:outline-none">
+                                        <option value="2 Guests" selected>2 Guests</option>
+                                        <option value="4 Guests">4 Guests</option>
+                                        <option value="6 Guests">6 Guests</option>
+                                        <option value="8 Guests">8 Guests</option>
+                                        <option value="10 Guests">10 Guests</option>
+                                        <option value="12 Guests (Group Table)">12 Guests (Group Table)</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="vip-zone" class="block text-xs font-semibold uppercase tracking-wider text-ivoryMuted mb-2">
+                                        Seating Zone *
+                                    </label>
+                                    <select id="vip-zone" required
+                                        class="w-full bg-obsidian/90 border border-champagne/25 focus:border-champagne rounded-2xl px-4 py-3 text-sm text-ivory focus:outline-none">
+                                        <option value="Rooftop Open-Air Deck">Rooftop Open-Air Deck</option>
+                                        <option value="Cozy Indoor Bistro">Cozy Indoor Bistro</option>
+                                        <option value="Outdoor Garden Patio">Outdoor Garden Patio</option>
+                                        <option value="Private Dining Room">Private Dining Room</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="vip-occasion" class="block text-xs font-semibold uppercase tracking-wider text-ivoryMuted mb-2">
+                                        Occasion
+                                    </label>
+                                    <select id="vip-occasion"
+                                        class="w-full bg-obsidian/90 border border-champagne/25 focus:border-champagne rounded-2xl px-4 py-3 text-sm text-ivory focus:outline-none">
+                                        <option value="Casual Hangout / Coffee">Casual Hangout / Coffee</option>
+                                        <option value="Birthday Celebration">Birthday Celebration</option>
+                                        <option value="Romantic Date / Anniversary">Romantic Date / Anniversary</option>
+                                        <option value="Family Dinner / Group Meet">Family Dinner / Group Meet</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="vip-notes" class="block text-xs font-semibold uppercase tracking-wider text-ivoryMuted mb-2">
+                                        Special Request
+                                    </label>
+                                    <input id="vip-notes" type="text" placeholder="Corner rooftop table, birthday cake setup..."
+                                        class="w-full bg-obsidian/90 border border-champagne/25 focus:border-champagne rounded-2xl px-4 py-3 text-sm text-ivory placeholder-ivoryMuted/50 focus:outline-none" />
+                                </div>
+                            </div>
+
+                            <button type="submit"
+                                class="w-full py-4 rounded-2xl bg-champagne hover:bg-champagneLight text-obsidian font-bold text-base transition-all shadow-amber-glow flex items-center justify-center gap-2.5">
+                                <span>Reserve Table via WhatsApp</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. BISTRO HIGHLIGHTS, AMENITIES & GALLERY                             -->
+    <!-- ===================================================================== -->
+    <section id="amenities" class="py-20 sm:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-champagne block mb-3">
+                    Ambience & Hospitality
+                </span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-ivory mb-5">
+                    Why Guests Love TT's Bistro
+                </h2>
+                <p class="text-ivoryMuted text-base leading-relaxed">
+                    Designed for effortless hangouts in Madhubana, Baranga—combining rooftop breezes, live music, barista coffee, and full wheelchair-accessible comfort.
+                </p>
+            </div>
+
+            <!-- 3 Verified Feature Cards from Google Business Profile -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                <div class="glass-panel rounded-3xl p-6 space-y-4">
+                    <h3 class="font-serif text-xl font-bold text-champagne border-b border-champagne/15 pb-3">Highlights & Vibe</h3>
+                    <ul class="space-y-2.5 text-xs text-ivoryMuted">
+                        <li>✓ Rooftop Seating & Outdoor Garden Patio</li>
+                        <li>✓ Live Music & Romantic, Trendy Ambience</li>
+                        <li>✓ Great Coffee, Tea Selection & Desserts</li>
+                        <li>✓ Happy-Hour Drinks & Small Plates</li>
+                        <li>✓ Family Friendly, Groups & University Hangouts</li>
+                    </ul>
+                </div>
+
+                <div class="glass-panel rounded-3xl p-6 space-y-4">
+                    <h3 class="font-serif text-xl font-bold text-champagne border-b border-champagne/15 pb-3">Dining & Service Modes</h3>
+                    <ul class="space-y-2.5 text-xs text-ivoryMuted">
+                        <li>✓ Breakfast, Brunch, Lunch & Dinner</li>
+                        <li>✓ Dine-In Table Service & Private Dining Room</li>
+                        <li>✓ Drive-Through, Takeaway & No-Contact Delivery</li>
+                        <li>✓ Vegetarian, Vegan & All-You-Can-Eat Options</li>
+                        <li>✓ Brunch & Evening Reservations Recommended</li>
+                    </ul>
+                </div>
+
+                <div class="glass-panel rounded-3xl p-6 space-y-4">
+                    <h3 class="font-serif text-xl font-bold text-champagne border-b border-champagne/15 pb-3">Accessibility & Comfort</h3>
+                    <ul class="space-y-2.5 text-xs text-ivoryMuted">
+                        <li>✓ Free High-Speed Wi-Fi & Clean Restrooms</li>
+                        <li>✓ Wheelchair-Accessible Car Park & Entrance</li>
+                        <li>✓ Wheelchair-Accessible Seating & Restroom</li>
+                        <li>✓ Credit Cards, Debit Cards & UPI Accepted</li>
+                        <li>✓ Open Daily Until 12:00 Midnight</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 4-Photo Curated Gallery -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-5">
+                <div class="md:col-span-6 relative group rounded-3xl overflow-hidden h-80 md:h-[430px] border border-champagne/20">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80"
+                         alt="TT's Coffee & Bistro Rooftop and Evening Dining"
+                         onerror="this.src='https://placehold.co/800x600/111622/F59E0B?text=Rooftop+Dining'"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/20 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <span class="px-3 py-1 rounded-full bg-champagne text-obsidian text-xs font-bold uppercase tracking-wider">
+                            Rooftop & Patio
+                        </span>
+                        <h3 class="font-serif text-2xl font-bold text-ivory mt-2">Open-Air Rooftop & Live Music</h3>
+                        <p class="text-xs text-ivoryMuted mt-1">Unwind under the evening sky with acoustic sessions and warm bistro lighting.</p>
+                    </div>
+                </div>
+
+                <div class="md:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div class="relative group rounded-3xl overflow-hidden h-64 sm:h-[205px] border border-champagne/20">
+                        <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=800&q=80"
+                             alt="Hazelnut and Caramel Frappes"
+                             onerror="this.src='https://placehold.co/600x400/111622/F59E0B?text=Signature+Frappes'"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h4 class="font-serif text-lg font-bold text-ivory">Signature Frappes</h4>
+                            <p class="text-xs text-ivoryMuted">Hazelnut, Irish, Caramel & Affogato.</p>
+                        </div>
+                    </div>
+
+                    <div class="relative group rounded-3xl overflow-hidden h-64 sm:h-[205px] border border-champagne/20">
+                        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=800&q=80"
+                             alt="Artisanal Italian Pasta"
+                             onerror="this.src='https://placehold.co/600x400/111622/F59E0B?text=Italian+Pasta'"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h4 class="font-serif text-lg font-bold text-ivory">Artisanal Pasta</h4>
+                            <p class="text-xs text-ivoryMuted">Aglio e Olio, Lasaniya & Au Gratin.</p>
+                        </div>
+                    </div>
+
+                    <div class="sm:col-span-2 relative group rounded-3xl overflow-hidden h-64 sm:h-[205px] border border-champagne/20">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=80"
+                             alt="Barbeque Platters and Golden Burgers"
+                             onerror="this.src='https://placehold.co/800x400/111622/F59E0B?text=Barbeque+%26+Burgers'"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/20 to-transparent"></div>
+                        <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between">
+                            <div>
+                                <h4 class="font-serif text-xl font-bold text-ivory">Barbeque Skewers & Golden Burgers</h4>
+                                <p class="text-xs text-ivoryMuted">Prawns, Fish & Chicken Barbeque alongside Chef's Special Golden Burgers.</p>
+                            </div>
+                            <span class="text-xs font-semibold text-champagne bg-obsidian/85 px-3 py-1 rounded-full border border-champagne/30">
+                                Open till 12 AM
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. GUEST REVIEWS & LOCATION                                           -->
+    <!-- ===================================================================== -->
+    <section id="reviews" class="py-20 sm:py-28 bg-charcoal/40 border-t border-champagne/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-14">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-[0.25em] text-champagne block mb-2">
+                        Verified Acclaim
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold text-ivory">
+                        Guest Impressions
+                    </h2>
+                </div>
+
+                <!-- 4.8 Verified Rating Badge -->
+                <div class="glass-panel rounded-3xl px-6 py-4 flex items-center gap-4 self-start md:self-auto">
+                    <div class="w-12 h-12 rounded-2xl bg-champagne/15 border border-champagne/30 flex items-center justify-center text-champagne font-bold text-lg">
+                        4.8★
+                    </div>
+                    <div>
+                        <p class="font-bold text-ivory text-sm">Google Verified Rating</p>
+                        <p class="text-xs text-ivoryMuted mt-0.5">1,783 Google Reviews • Food, Ambiance & Service</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reviews Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-20">
+                <article class="glass-panel rounded-3xl p-7 flex flex-col justify-between">
+                    <div>
+                        <p class="text-champagne text-sm mb-3">★★★★★</p>
+                        <p class="text-ivory/90 text-sm leading-relaxed mb-6">
+                            "A great experience especially if you are looking for a place to hangout with friends and loved ones. The interior is beautifully designed and well maintained, and the food is simply superb."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-champagne/15">
+                        <div class="w-10 h-10 rounded-full bg-champagne/20 text-champagne font-bold flex items-center justify-center text-sm">
+                            SS
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-semibold text-ivory">Satyabrata Swain</h4>
+                            <p class="text-xs text-ivoryMuted">Google Local Guide • Dinner ₹400–600</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="glass-panel rounded-3xl p-7 flex flex-col justify-between">
+                    <div>
+                        <p class="text-champagne text-sm mb-3">★★★★★</p>
+                        <p class="text-ivory/90 text-sm leading-relaxed mb-6">
+                            "Wonderful ambiance with both indoor and rooftop outdoor seating options. The hazelnut frappe, grilled fish with lemon butter sauce, and pasta are must-tries."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-champagne/15">
+                        <div class="w-10 h-10 rounded-full bg-champagne/20 text-champagne font-bold flex items-center justify-center text-sm">
+                            AP
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-semibold text-ivory">Ananya Panda</h4>
+                            <p class="text-xs text-ivoryMuted">Verified Bistro Diner</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="glass-panel rounded-3xl p-7 flex flex-col justify-between">
+                    <div>
+                        <p class="text-champagne text-sm mb-3">★★★★★</p>
+                        <p class="text-ivory/90 text-sm leading-relaxed mb-6">
+                            "Attentive and friendly staff who provide excellent service. Great spot near Baranga & Madhupur for late evening coffee, live music, and group celebrations."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-champagne/15">
+                        <div class="w-10 h-10 rounded-full bg-champagne/20 text-champagne font-bold flex items-center justify-center text-sm">
+                            RD
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-semibold text-ivory">Rohan Das</h4>
+                            <p class="text-xs text-ivoryMuted">Google Verified Guest</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Location & Concierge Desk -->
+            <div id="location" class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch pt-8 border-t border-champagne/15">
+                <div class="lg:col-span-5 glass-panel rounded-3xl p-7 sm:p-9 flex flex-col justify-between space-y-8">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-[0.25em] text-champagne block mb-2">
+                            Destination & Bistro Desk
+                        </span>
+                        <h3 id="footer-property-title" class="font-serif text-3xl font-bold text-ivory mb-6">
+                            TT's Coffee & Bistro
+                        </h3>
+
+                        <div class="space-y-5 text-sm">
+                            <div>
+                                <p class="font-semibold text-champagne text-xs uppercase tracking-wider">Address</p>
+                                <p id="footer-address" class="text-ivory mt-1">
+                                    CRMP+43F, Rd, Madhubana, Baranga, Madhupur, Odisha 754005
+                                </p>
+                            </div>
+
+                            <div class="space-y-1.5">
+                                <p class="font-semibold text-champagne text-xs uppercase tracking-wider">Opening Hours</p>
+                                <div class="flex justify-between text-ivoryMuted text-xs border-b border-champagne/10 pb-1.5">
+                                    <span>Monday – Sunday</span>
+                                    <span id="footer-bistro-hours" class="text-champagne font-semibold">10:00 AM – 12:00 AM</span>
+                                </div>
+                                <div class="flex justify-between text-ivoryMuted text-xs">
+                                    <span>Peak Evening Hours</span>
+                                    <span class="text-ivory font-medium">5:00 PM – 11:00 PM</span>
+                                </div>
+                            </div>
+
+                            <div>
+                                <p class="font-semibold text-champagne text-xs uppercase tracking-wider">Phone & WhatsApp Ordering</p>
+                                <p id="footer-phone" class="text-ivory mt-1 font-semibold">+91 98614 70629</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                        <a id="footer-call-btn" href="tel:+919861470629"
+                           class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-champagne hover:bg-champagneLight text-obsidian font-bold text-sm transition-colors">
+                            <span>Call Bistro</span>
+                        </a>
+                        <a id="footer-wa-btn" href="https://wa.me/919861470629" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm transition-colors">
+                            <span>WhatsApp Us</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 rounded-3xl overflow-hidden border border-champagne/20 min-h-[350px] shadow-2xl">
+                    <iframe
+                        id="hotel-map-iframe"
+                        title="TT's Coffee & Bistro Location Map"
+                        src="https://maps.google.com/maps?q=TT's%20Coffee%20%26%20Bistro,%20Baranga,%20Madhupur,%20Odisha%20754005&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                        class="w-full h-full min-h-[350px] border-0"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-obsidian border-t border-champagne/15 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivoryMuted">
+            <div>
+                <span id="copyright-property" class="font-semibold text-ivory">TT's Coffee & Bistro</span>
+                <span> • CRMP+43F, Rd, Madhubana, Baranga, Madhupur, Odisha 754005</span>
+            </div>
+            <div class="flex items-center gap-6">
+                <a id="footer-ig-link" href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="hover:text-champagne transition-colors">
+                    <span id="footer-ig-handle">@ttscoffeeandbistro</span>
+                </a>
+                <a href="#bistro-menu" class="hover:text-champagne transition-colors">Menu</a>
+                <a href="#vip-table" class="hover:text-champagne transition-colors">Book Table</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- SLIDE-OVER PRE-ORDER / TABLE ORDER CART DRAWER                        -->
+    <!-- ===================================================================== -->
+    <div id="cart-backdrop" class="fixed inset-0 bg-black/75 backdrop-blur-xs z-50 hidden transition-opacity"></div>
+    <aside id="cart-drawer" aria-label="Bistro Order Bag"
+        class="fixed top-0 right-0 h-full w-full max-w-md bg-obsidian border-l border-champagne/25 z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl">
+        <div class="p-6 border-b border-champagne/15 flex items-center justify-between bg-charcoal">
+            <div>
+                <h3 class="font-serif text-2xl font-bold text-ivory">Your Bistro Order</h3>
+                <p class="text-xs text-ivoryMuted">Instant WhatsApp order & pickup</p>
+            </div>
+            <button id="close-cart-btn" type="button" aria-label="Close Cart"
+                class="w-10 h-10 rounded-xl bg-obsidian text-ivoryMuted hover:text-ivory flex items-center justify-center border border-champagne/20 font-bold">
+                ✕
+            </button>
+        </div>
+
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+            <!-- Rendered by JS -->
+        </div>
+
+        <div id="cart-footer" class="p-6 border-t border-champagne/20 bg-charcoal space-y-4">
+            <div class="space-y-1.5 text-sm">
+                <div class="flex justify-between text-ivoryMuted">
+                    <span>Item Subtotal</span>
+                    <span id="cart-subtotal">₹0</span>
+                </div>
+                <div class="flex justify-between text-ivoryMuted">
+                    <span>GST (5%)</span>
+                    <span id="cart-gst">₹0</span>
+                </div>
+                <div class="flex justify-between text-lg font-bold text-ivory pt-2 border-t border-champagne/15">
+                    <span>Total Payable</span>
+                    <span id="cart-total" class="text-champagne">₹0</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2.5">
+                <select id="cart-service-type" class="bg-obsidian border border-champagne/25 rounded-xl px-3 py-2.5 text-xs text-ivory focus:outline-none">
+                    <option value="Dine-In / Rooftop Table">Dine-In / Rooftop</option>
+                    <option value="Takeaway Pickup">Takeaway Pickup</option>
+                    <option value="Drive-Through Pickup">Drive-Through</option>
+                    <option value="No-Contact Home Delivery">Home Delivery</option>
+                </select>
+                <input id="cart-table-room" type="text" placeholder="Table No. / Address"
+                    class="bg-obsidian border border-champagne/25 rounded-xl px-3 py-2.5 text-xs text-ivory placeholder-ivoryMuted/60 focus:outline-none" />
+            </div>
+
+            <button id="whatsapp-order-btn" type="button"
+                class="w-full py-3.5 px-5 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm flex items-center justify-center gap-2 transition-colors shadow-lg">
+                <span>Send Order via WhatsApp</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- ===================================================================== -->
+    <!-- TABLE RESERVATION CONFIRMATION MODAL                                  -->
+    <!-- ===================================================================== -->
+    <div id="vip-confirm-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+        <div class="glass-panel bg-obsidian rounded-3xl max-w-md w-full p-7 sm:p-8 border border-champagne/30 shadow-2xl text-center">
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-champagne">Rooftop & Bistro Desk</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory mt-1 mb-2">Reservation Ready</h3>
+            <p class="text-xs text-ivoryMuted mb-5">
+                Pass ID: <strong id="vip-pass-id" class="text-champagne font-mono">TTB-9012</strong>. Tap below to confirm your table directly on WhatsApp.
+            </p>
+            <div id="vip-summary-box" class="bg-charcoal/90 rounded-2xl p-4 text-left text-xs space-y-2 border border-champagne/15 mb-6 text-ivoryMuted">
+            </div>
+            <div class="space-y-3">
+                <a id="vip-wa-dispatch" href="#" target="_blank" rel="noopener noreferrer"
+                   class="w-full py-3.5 px-5 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm flex items-center justify-center gap-2 transition-colors">
+                    <span>Confirm via WhatsApp</span>
+                </a>
+                <button id="close-vip-modal" type="button"
+                    class="w-full py-3 rounded-2xl bg-charcoal hover:bg-charcoalLight text-ivoryMuted hover:text-ivory text-xs font-semibold transition-colors">
+                    Close Window
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast-banner" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300">
+        <div class="bg-champagne text-obsidian px-5 py-3 rounded-2xl shadow-2xl flex items-center gap-2.5 text-xs sm:text-sm font-bold">
+            <span id="toast-message">Added to order</span>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- CENTRALIZED CONFIGURATION & COMPLETE MENU ENGINE                      -->
+    <!-- ===================================================================== -->
+    <script>
+        /**
+         * 1. CENTRALIZED CLIENT CONFIGURATION (Update in 2 Minutes)
+         */
+        const BISTRO_CONFIG = {
+            propertyName: "TT's Coffee & Bistro",
+            shortName: "TT's Coffee & Bistro",
+            tagline: "Cozy family restaurant & rooftop lounge featuring handcrafted Frappes, Italian Pasta, Chef's Special Golden Burgers, Barbeque Starters, and Live Music at Madhubana, Baranga.",
+            address: "CRMP+43F, Rd, Madhubana, Baranga, Madhupur, Odisha 754005",
+            phoneDisplay: "+91 98614 70629",
+            whatsappNumber: "919861470629",
+            openHour: 10,
+            closeHour: 24,
+            hoursDisplay: "10:00 AM – 12:00 AM",
+            instagramHandle: "@ttscoffeeandbistro",
+            instagramUrl: "https://www.instagram.com/",
+            googleMapsEmbedUrl: "https://maps.google.com/maps?q=TT's%20Coffee%20%26%20Bistro,%20Baranga,%20Madhupur,%20Odisha%20754005&t=&z=15&ie=UTF8&iwloc=&output=embed"
+        };
+
+        /**
+         * 2. COMPLETE TT'S COFFEE & BISTRO MENU (ALL 49 ITEMS FROM SCREENSHOTS)
+         */
+        const CAT_IMAGES = {
+            "Coffee": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=600&q=80",
+            "Salads": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+            "Starters": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80",
+            "Fried Rice and Noodles": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=600&q=80",
+            "Pizza and Pasta": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=600&q=80",
+            "Burgers and Sandwiches": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80",
+            "Wraps": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=600&q=80",
+            "Accompaniment": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80",
+            "Drinks (Beverages)": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=600&q=80"
+        };
+
+        // Tuple format: [Name, Category, Price, isVeg, isSpecial, Description]
+        const RAW_MENU_ITEMS = [
+            // 1. Coffee (8)
+            ["Caramel Frappe", "Coffee", 169, true, true, "Velvety blended cold coffee swirled with golden caramel sauce and topped with whipped cream."],
+            ["Espresso Frappe", "Coffee", 149, true, false, "Bold double-shot espresso ice-blended to creamy perfection for pure coffee lovers."],
+            ["Iced Mocha", "Coffee", 149, true, false, "Chilled espresso layered with rich dark chocolate and cold milk over ice."],
+            ["Affogato Coffee", "Coffee", 169, true, true, "Hot, freshly pulled espresso poured over a scoop of creamy vanilla bean gelato."],
+            // 6. Burgers and Sandwiches (12)
+            ["Veg Tikka Burger", "Burgers and Sandwiches", 149, true, false, "Spiced tandoori veg tikka patty layered with crisp lettuce, onions, and mint mayo in a toasted bun."],
+            ["Aloo Tikka Burger", "Burgers and Sandwiches", 149, true, false, "Golden crispy spiced potato patty topped with tangy sauces, fresh veggies, and cheese."],
+            ["Paneer Tikka Burger", "Burgers and Sandwiches", 169, true, false, "Char-grilled smoky paneer tikka slab stacked with pickled onions and creamy dressing."],
+            ["Veg Tts Golden Burger", "Burgers and Sandwiches", 199, true, true, "Chef's Special double-layered signature golden burger packed with melted cheese and house secret sauce."],
+            ["Veg Sandwich", "Burgers and Sandwiches", 99, true, false, "Freshly layered cucumber, tomato, lettuce, and herbed mayo between soft bread slices."],
+            ["Aloo Tikki Sandwich", "Burgers and Sandwiches", 109, true, false, "Crispy spiced potato patty tucked inside toasted bread with mint chutney and fresh veggies."],
+            ["Paneer Sandwich", "Burgers and Sandwiches", 139, true, false, "Soft spiced cottage cheese cubes and crunchy peppers grilled between golden-buttered bread."],
+            ["Corn Cheese Sandwich", "Burgers and Sandwiches", 129, true, true, "Sweet golden corn kernels folded in melted mozzarella and cheddar cheese, grilled crisp."],
+            ["Spiced Cheesy Sandwich", "Burgers and Sandwiches", 129, true, false, "Zesty herb-and-chilli seasoned cheese melt toasted to golden perfection."],
+            ["Club Sandwich", "Burgers and Sandwiches", 159, true, true, "Triple-decker café classic stacked with fresh garden veggies, cheese slice, coleslaw, and fries."],
+            ["Chicken Mayo Sandwich", "Burgers and Sandwiches", 169, false, false, "Tender shredded chicken tossed in creamy herb mayonnaise between toasted bread slices."],
+            ["Chicken Tikka Sandwich", "Burgers and Sandwiches", 179, false, true, "Smoky tandoori chicken tikka chunks layered with mint mayo, onions, and melted cheese."],
+
+            // 7. Wraps (8)
+            ["Veg Wrap", "Wraps", 179, true, false, "Warm tortilla rolled with spiced garden vegetables, crunchy lettuce, and tangy bistro dressing."],
+            ["Aloo Tikki Wrap", "Wraps", 179, true, false, "Crispy golden potato tikki wrapped with pickled onions, mint chutney, and creamy mayo."],
+            ["Veg Golden Wrap", "Wraps", 239, true, true, "House-signature loaded golden veggie and cheese wrap grilled crisp and served with fries."],
+            ["Spicy Paneer Wrap", "Wraps", 179, true, false, "Fiery peri-peri tossed paneer strips rolled with crisp slaw and smoky chipotle mayo."],
+            ["Paneer Tikka Wrap", "Wraps", 199, true, true, "Char-grilled tandoori paneer tikka cubes wrapped in a soft flatbread with mint yogurt sauce."],
+            ["Cheesy Chicken Wrap", "Wraps", 189, false, true, "Juicy herb-grilled chicken strips smothered in melted cheese sauce inside a toasted wrap."],
+            ["Mughlai Chicken Wrap", "Wraps", 189, false, false, "Rich royal Mughlai-spiced chicken and egg roll finished with caramelized onions and mint sauce."],
+            ["Chicken Tikka Wrap", "Wraps", 209, false, true, "Smoky tandoori chicken tikka skewers rolled with crisp onions, peppers, and house dressing."],
+
+            // 8. Accompaniment (1)
+            ["Green Salad", "Accompaniment", 69, true, false, "Freshly sliced garden cucumbers, tomatoes, carrots, onions, and lemon wedges."],
+
+            // 9. Drinks (Beverages) (27)
+            ["KitKat Milkshake", "Drinks (Beverages)", 159, true, false, "Thick creamy chocolate shake blended with crunchy KitKat wafer bars and chocolate drizzle."],
+            ["KitKat Caramel Milkshake", "Drinks (Beverages)", 169, true, false, "Crunchy KitKat milkshake swirled with rich buttery caramel sauce and whipped cream."],
+            ["Oreo Milkshake", "Drinks (Beverages)", 159, true, false, "Classic cookies-and-cream shake blended with crushed Oreo biscuits and vanilla ice cream."],
+            ["Brownie Milkshake", "Drinks (Beverages)", 189, true, true, "Decadent fudgy chocolate brownie blended into a thick velvety shake topped with brownie chunks."],
+            ["Dark Fantacy Milkshake", "Drinks (Beverages)", 159, true, false, "Rich molten-choco Dark Fantasy cookie shake finished with dark cocoa dust."],
+            ["Hide And Seek Milkshake", "Drinks (Beverages)", 169, true, false, "Chocolate-chip cookie bliss blended with chilled creamy milk and ice cream."],
+            ["Vanilla Milkshake", "Drinks (Beverages)", 139, true, false, "Smooth, timeless Madagascar vanilla bean milkshake topped with whipped cream."],
+            ["Chocolate Milkshake", "Drinks (Beverages)", 149, true, false, "Rich Belgian-style dark chocolate milkshake blended to thick, frosty perfection."],
+            ["Strawberry Milkshake", "Drinks (Beverages)", 139, true, false, "Sweet, creamy strawberry milkshake swirled with berry compote."],
+            ["Kesar Pista Elaichi Milkshake", "Drinks (Beverages)", 139, true, false, "Royal saffron, roasted pistachio, and aromatic green cardamom blended in chilled creamy milk."],
+            ["Tts Special Death By Chocolate Milkshake", "Drinks (Beverages)", 199, true, true, "Chef's Special triple-chocolate overload shake crowned with brownie, choco chips, and fudge."],
+            ["Virgin Marry Cooler", "Drinks (Beverages)", 149, true, false, "Non-alcoholic spiced tomato, Worcestershire, Tabasco, and zesty lemon refresher."],
+            ["Blue Heaven Cooler", "Drinks (Beverages)", 149, true, false, "Sparkling electric-blue curaçao citrus mocktail with crushed mint and lime."],
+            ["Salted Lemonade Cooler", "Drinks (Beverages)", 139, true, false, "Crisp freshly squeezed lime fizz balanced with a refreshing pinch of rock salt."],
+            ["Sweet Lemonade Cooler", "Drinks (Beverages)", 139, true, false, "Chilled classic sweet-and-tangy lemon cooler served over crushed ice."],
+            ["Thumps Float Cooler", "Drinks (Beverages)", 129, true, false, "Chilled fizzy cola topped with a creamy scoop of vanilla ice cream."],
+            ["Litchi Cooler", "Drinks (Beverages)", 139, true, false, "Fragrant sweet litchi mocktail shaken with lime juice and sparkling soda."],
+            ["Watermelon Cooler", "Drinks (Beverages)", 129, true, false, "Freshly pressed ruby watermelon juice muddled with garden mint and lime."],
+            ["Green Apple Cooler", "Drinks (Beverages)", 139, true, false, "Crisp, tangy Granny Smith green apple fizz served ice-cold with mint."],
+            ["Mango Madness Smoothie", "Drinks (Beverages)", 149, true, false, "Thick, tropical Alphonso mango smoothie blended with creamy yogurt and ice."],
+            ["Apple Twister Smoothie", "Drinks (Beverages)", 149, true, false, "Refreshing orchard-fresh apple smoothie with a hint of cinnamon and honey."],
+            ["Pineapple Thick Smoothie", "Drinks (Beverages)", 149, true, false, "Velvety golden pineapple smoothie blended thick and frosty."],
+            ["Strawberry Punch Smoothie", "Drinks (Beverages)", 149, true, false, "Non-alcoholic berry-burst strawberry smoothie blended creamy and chilled."],
+            ["Chocolate Shots", "Drinks (Beverages)", 199, true, true, "Rich, velvety molten dark-chocolate dessert shots served chilled."],
+            ["Chilli Guava Shots", "Drinks (Beverages)", 199, true, true, "Tangy pink guava nectar rimmed with spicy red chilli and chaat salt."],
+            ["Mango Shots", "Drinks (Beverages)", 199, true, false, "Concentrated Alphonso mango pulp shots with a zesty citrus kick."],
+            ["Strawberry Shots", "Drinks (Beverages)", 199, true, false, "Sweet-tart ruby strawberry shots chilled for party rounds."]
+        ];
+
+        const BISTRO_MENU_DATA = RAW_MENU_ITEMS.map((item, idx) => ({
+            id: `tt-dish-${idx + 1}`,
+            name: item[0],
+            category: item[1],
+            price: item[2],
+            isVeg: item[3],
+            special: item[4],
+            notes: item[5],
+            image: CAT_IMAGES[item[1]] || CAT_IMAGES["Coffee"]
+        }));
+
+        /**
+         * 3. APPLICATION STATE & LOCALSTORAGE PERSISTENCE
+         */
+        const STORAGE_KEY_DRAFTS = "tts_bistro_drafts_v1";
+        const STORAGE_KEY_CART = "tts_bistro_cart_v1";
+
+        function loadDrafts() {
+            try {
+                return JSON.parse(localStorage.getItem(STORAGE_KEY_DRAFTS)) || {};
+            } catch (e) {
+                return {};
+            }
+        }
+
+        function saveDrafts() {
+            try {
+                localStorage.setItem(STORAGE_KEY_DRAFTS, JSON.stringify(appState.drafts));
+            } catch (e) {}
+        }
+
+        function loadCart() {
+            try {
+                return JSON.parse(localStorage.getItem(STORAGE_KEY_CART)) || [];
+            } catch (e) {
+                return [];
+            }
+        }
+
+        function saveCart() {
+            try {
+                localStorage.setItem(STORAGE_KEY_CART, JSON.stringify(appState.cart));
+            } catch (e) {}
+        }
+
+        const appState = {
+            barCategory: "All",
+            barSearch: "",
+            barVegOnly: false,
+            drafts: loadDrafts(),
+            cart: loadCart()
+        };
+
+        /**
+         * 4. HELPER UTILITIES
+         */
+        function getTomorrowDate(offsetDays = 1) {
+            const d = new Date();
+            d.setDate(d.getDate() + offsetDays);
+            return d.toISOString().split("T")[0];
+        }
+
+        let toastTimer = null;
+        function showToast(msg) {
+            const banner = document.getElementById("toast-banner");
+            const text = document.getElementById("toast-message");
+            if (!banner || !text) return;
+            text.textContent = msg;
+            banner.classList.remove("opacity-0");
+            banner.classList.add("opacity-100");
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                banner.classList.remove("opacity-100");
+                banner.classList.add("opacity-0");
+            }, 2400);
+        }
+
+        function hydrateConfig() {
+            document.getElementById("nav-property-name").textContent = BISTRO_CONFIG.shortName;
+            document.getElementById("hero-tagline").textContent = BISTRO_CONFIG.tagline;
+            document.getElementById("footer-property-title").textContent = BISTRO_CONFIG.propertyName;
+            document.getElementById("footer-address").textContent = BISTRO_CONFIG.address;
+            document.getElementById("footer-phone").textContent = BISTRO_CONFIG.phoneDisplay;
+            document.getElementById("footer-bistro-hours").textContent = BISTRO_CONFIG.hoursDisplay;
+            document.getElementById("copyright-property").textContent = BISTRO_CONFIG.propertyName;
+            document.getElementById("footer-ig-handle").textContent = BISTRO_CONFIG.instagramHandle;
+            document.getElementById("footer-ig-link").href = BISTRO_CONFIG.instagramUrl;
+            document.getElementById("footer-call-btn").href = `tel:+${BISTRO_CONFIG.whatsappNumber}`;
+            document.getElementById("footer-wa-btn").href = `https://wa.me/${BISTRO_CONFIG.whatsappNumber}`;
+            document.getElementById("hotel-map-iframe").src = BISTRO_CONFIG.googleMapsEmbedUrl;
+
+            const defaultDate = appState.drafts.vipDate || getTomorrowDate(1);
+            document.getElementById("quick-date").value = defaultDate;
+            document.getElementById("vip-date").value = defaultDate;
+
+            if (appState.drafts.vipTime) {
+                document.getElementById("quick-time").value = appState.drafts.vipTime;
+                document.getElementById("vip-time").value = appState.drafts.vipTime;
+            }
+            if (appState.drafts.vipGuests) {
+                document.getElementById("quick-guests").value = appState.drafts.vipGuests;
+                document.getElementById("vip-guests").value = appState.drafts.vipGuests;
+            }
+            if (appState.drafts.vipZone) {
+                document.getElementById("quick-zone").value = appState.drafts.vipZone;
+                document.getElementById("vip-zone").value = appState.drafts.vipZone;
+            }
+            if (appState.drafts.vipName) {
+                document.getElementById("vip-name").value = appState.drafts.vipName;
+            }
+            if (appState.drafts.vipPhone) {
+                document.getElementById("vip-phone").value = appState.drafts.vipPhone;
+            }
+        }
+
+        function updateBistroStatus() {
+            const now = new Date();
+            const currentHour = now.getHours() + now.getMinutes() / 60;
+            const isOpen = currentHour >= BISTRO_CONFIG.openHour && currentHour < BISTRO_CONFIG.closeHour;
+
+            const dot = document.getElementById("lounge-status-dot");
+            const text = document.getElementById("lounge-status-text");
+
+            if (isOpen) {
+                dot.className = "w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse";
+                text.textContent = "TT's Bistro & Rooftop: Open Now • Until 12:00 AM";
+            } else {
+                dot.className = "w-2.5 h-2.5 rounded-full bg-champagne";
+                text.textContent = "TT's Bistro & Rooftop: Opens Daily at 10:00 AM";
+            }
+        }
+
+        function jumpToCategory(categoryName) {
+            appState.barCategory = categoryName;
+            renderBarTabs();
+            renderBarMenu();
+            document.getElementById("bistro-menu").scrollIntoView({ behavior: "smooth" });
+        }
+
+        /**
+         * 5. MENU RENDERING & CART LOGIC
+         */
+        function renderBarTabs() {
+            const categories = [
+                "All",
+                "Coffee",
+                "Salads",
+                "Starters",
+                "Fried Rice and Noodles",
+                "Pizza and Pasta",
+                "Burgers and Sandwiches",
+                "Wraps",
+                "Accompaniment",
+                "Drinks (Beverages)"
+            ];
+            const container = document.getElementById("bar-category-tabs");
+
+            container.innerHTML = categories.map(cat => {
+                const count = cat === "All"
+                    ? BISTRO_MENU_DATA.length
+                    : BISTRO_MENU_DATA.filter(i => i.category === cat).length;
+                const active = appState.barCategory === cat;
+                return `
+                    <button type="button" data-bar-cat="${cat}"
+                        class="px-4 py-2 rounded-2xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all ${
+                            active
+                                ? "bg-champagne text-obsidian shadow-md"
+                                : "bg-obsidian/80 text-ivoryMuted hover:text-ivory border border-champagne/20"
+                        }">
+                        ${cat} <span class="opacity-75 text-[11px]">(${count})</span>
+                    </button>
+                `;
+            }).join("");
+
+            container.querySelectorAll("button").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    appState.barCategory = btn.dataset.barCat;
+                    renderBarTabs();
+                    renderBarMenu();
+                });
+            });
+        }
+
+        function renderBarMenu() {
+            const grid = document.getElementById("bar-menu-grid");
+            const counter = document.getElementById("menu-results-counter");
+            const query = appState.barSearch.trim().toLowerCase();
+
+            const filtered = BISTRO_MENU_DATA.filter(item => {
+                const matchCat = appState.barCategory === "All" || item.category === appState.barCategory;
+                const matchVeg = !appState.barVegOnly || item.isVeg;
+                const matchSearch = !query ||
+                    item.name.toLowerCase().includes(query) ||
+                    item.notes.toLowerCase().includes(query) ||
+                    item.category.toLowerCase().includes(query);
+                return matchCat && matchVeg && matchSearch;
+            });
+
+            if (counter) {
+                counter.textContent = `Showing ${filtered.length} of ${BISTRO_MENU_DATA.length} items`;
+            }
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full text-center py-12 glass-panel rounded-3xl">
+                        <p class="font-serif text-2xl text-ivory mb-2">No matching items found</p>
+                        <p class="text-xs text-ivoryMuted">Try clearing your search filter or switching to "All".</p>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(item => {
+                const inCart = appState.cart.find(c => c.id === item.id);
+                return `
+                    <div class="glass-panel rounded-3xl p-4 flex flex-col justify-between gap-4 hover:border-champagne/45 transition-all group">
+                        <div class="flex gap-4">
+                            <img src="${item.image}" alt="${item.name}"
+                                 onerror="this.src='https://placehold.co/300x300/111622/F59E0B?text=TT%27s'"
+                                 class="w-24 h-24 rounded-2xl object-cover shrink-0 border border-champagne/20 group-hover:scale-105 transition-transform" />
+                            <div class="flex-1 min-w-0">
+                                <div class="flex items-center justify-between gap-2 mb-1">
+                                    <span class="w-4 h-4 rounded-sm border ${item.isVeg ? "border-emerald-500" : "border-rose-500"} flex items-center justify-center shrink-0" title="${item.isVeg ? "Vegetarian" : "Non-Vegetarian"}">
+                                        <span class="w-2 h-2 rounded-full ${item.isVeg ? "bg-emerald-500" : "bg-rose-500"}"></span>
+                                    </span>
+                                    ${item.special ? `<span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-champagne/20 text-champagne truncate">Chef's Special</span>` : `<span class="text-[10px] text-ivoryMuted truncate">${item.category}</span>`}
+                                </div>
+                                <h4 class="font-serif text-lg font-bold text-ivory leading-snug mb-1">${item.name}</h4>
+                                <p class="text-xs text-ivoryMuted line-clamp-2 leading-relaxed">${item.notes}</p>
+                            </div>
+                        </div>
+
+                        <div class="pt-3 border-t border-champagne/10 flex items-center justify-between">
+                            <span class="font-bold text-champagne text-base">₹${item.price.toLocaleString("en-IN")}</span>
+                            ${
+                                inCart
+                                    ? `<div class="inline-flex items-center gap-2.5 bg-obsidian border border-champagne/40 rounded-xl px-2 py-1">
+                                         <button type="button" onclick="updateCartQty('${item.id}', -1)" class="w-6 h-6 rounded-lg bg-charcoal text-ivory hover:text-champagne font-bold text-xs">−</button>
+                                         <span class="text-xs font-bold text-ivory min-w-[1rem] text-center">${inCart.qty}</span>
+                                         <button type="button" onclick="updateCartQty('${item.id}', 1)" class="w-6 h-6 rounded-lg bg-champagne text-obsidian font-bold text-xs">+</button>
+                                       </div>`
+                                    : `<button type="button" onclick="addToCart('${item.id}')"
+                                         class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-champagne/15 hover:bg-champagne text-champagne hover:text-obsidian border border-champagne/35 text-xs font-bold transition-colors">
+                                         <span>+ Add to Order</span>
+                                       </button>`
+                            }
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        function addToCart(itemId) {
+            const dish = BISTRO_MENU_DATA.find(d => d.id === itemId);
+            if (!dish) return;
+            const existing = appState.cart.find(c => c.id === itemId);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                appState.cart.push({ id: dish.id, name: dish.name, price: dish.price, isVeg: dish.isVeg, qty: 1 });
+            }
+            saveCart();
+            renderBarMenu();
+            renderCart();
+            showToast(`Added "${dish.name}" to order`);
+        }
+
+        function updateCartQty(itemId, delta) {
+            const idx = appState.cart.findIndex(c => c.id === itemId);
+            if (idx === -1) return;
+            appState.cart[idx].qty += delta;
+            if (appState.cart[idx].qty <= 0) {
+                appState.cart.splice(idx, 1);
+            }
+            saveCart();
+            renderBarMenu();
+            renderCart();
+        }
+
+        function renderCart() {
+            const container = document.getElementById("cart-items-container");
+            const footer = document.getElementById("cart-footer");
+            const badge = document.getElementById("cart-badge-count");
+
+            const totalItems = appState.cart.reduce((sum, item) => sum + item.qty, 0);
+            badge.textContent = totalItems;
+
+            if (appState.cart.length === 0) {
+                container.innerHTML = `
+                    <div class="h-full flex flex-col items-center justify-center text-center py-12">
+                        <h4 class="font-serif text-xl font-bold text-ivory mb-1">Your order bag is empty</h4>
+                        <p class="text-xs text-ivoryMuted max-w-xs">
+                            Add Frappes, Pasta, Golden Burgers, or Barbeque Starters to send an instant order via WhatsApp.
+                        </p>
+                    </div>
+                `;
+                footer.classList.add("hidden");
+                return;
+            }
+
+            footer.classList.remove("hidden");
+
+            container.innerHTML = appState.cart.map(item => `
+                <div class="bg-charcoal rounded-2xl p-4 border border-champagne/15 flex items-center justify-between gap-3">
+                    <div class="flex items-start gap-2.5 min-w-0">
+                        <span class="mt-1 w-3.5 h-3.5 rounded-sm border ${item.isVeg ? "border-emerald-500" : "border-rose-500"} flex items-center justify-center shrink-0">
+                            <span class="w-1.5 h-1.5 rounded-full ${item.isVeg ? "bg-emerald-500" : "bg-rose-500"}"></span>
+                        </span>
+                        <div class="truncate">
+                            <h5 class="text-sm font-semibold text-ivory truncate">${item.name}</h5>
+                            <p class="text-xs text-ivoryMuted">₹${item.price} × ${item.qty} = <span class="text-champagne font-semibold">₹${item.price * item.qty}</span></p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0">
+                        <button type="button" onclick="updateCartQty('${item.id}', -1)"
+                            class="w-7 h-7 rounded-xl bg-obsidian text-ivory hover:text-champagne border border-champagne/20 font-bold text-xs">−</button>
+                        <span class="text-xs font-bold w-4 text-center">${item.qty}</span>
+                        <button type="button" onclick="updateCartQty('${item.id}', 1)"
+                            class="w-7 h-7 rounded-xl bg-obsidian text-ivory hover:text-champagne border border-champagne/20 font-bold text-xs">+</button>
+                    </div>
+                </div>
+            `).join("");
+
+            const subtotal = appState.cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+            const gst = Math.round(subtotal * 0.05);
+            const total = subtotal + gst;
+
+            document.getElementById("cart-subtotal").textContent = `₹${subtotal.toLocaleString("en-IN")}`;
+            document.getElementById("cart-gst").textContent = `₹${gst.toLocaleString("en-IN")}`;
+            document.getElementById("cart-total").textContent = `₹${total.toLocaleString("en-IN")}`;
+        }
+
+        function openCartDrawer() {
+            document.getElementById("cart-backdrop").classList.remove("hidden");
+            document.getElementById("cart-drawer").classList.remove("translate-x-full");
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeCartDrawer() {
+            document.getElementById("cart-backdrop").classList.add("hidden");
+            document.getElementById("cart-drawer").classList.add("translate-x-full");
+            document.body.style.overflow = "";
+        }
+
+        /**
+         * 6. INITIALIZATION & EVENT LISTENERS
+         */
+        function initApp() {
+            try {
+                hydrateConfig();
+                updateBistroStatus();
+                setInterval(updateBistroStatus, 60000);
+
+                renderBarTabs();
+                renderBarMenu();
+                renderCart();
+
+                // Mobile Menu Drawer
+                const mobileBtn = document.getElementById("mobile-menu-btn");
+                const mobileDrawer = document.getElementById("mobile-drawer");
+
+                if (mobileBtn && mobileDrawer) {
+                    mobileBtn.addEventListener("click", () => {
+                        mobileDrawer.classList.toggle("hidden");
+                    });
+                    document.querySelectorAll(".mobile-nav-link").forEach(link => {
+                        link.addEventListener("click", () => {
+                            mobileDrawer.classList.add("hidden");
+                        });
+                    });
+                }
+
+                // Cart Drawer Open / Close & WhatsApp Order Dispatch
+                document.getElementById("open-cart-btn").addEventListener("click", openCartDrawer);
+                document.getElementById("close-cart-btn").addEventListener("click", closeCartDrawer);
+                document.getElementById("cart-backdrop").addEventListener("click", closeCartDrawer);
+
+                document.getElementById("whatsapp-order-btn").addEventListener("click", () => {
+                    if (appState.cart.length === 0) return;
+
+                    const subtotal = appState.cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+                    const gst = Math.round(subtotal * 0.05);
+                    const total = subtotal + gst;
+                    const serviceType = document.getElementById("cart-service-type").value;
+                    const tableOrRoom = document.getElementById("cart-table-room").value.trim();
+
+                    const lines = [
+                        `*NEW ORDER — ${BISTRO_CONFIG.propertyName.toUpperCase()}*`,
+                        `Order Type: *${serviceType}*`,
+                        tableOrRoom ? `Table / Delivery Note: *${tableOrRoom}*` : null,
+                        `--------------------------------`,
+                        ...appState.cart.map((item, i) => `${i + 1}. ${item.name} (${item.isVeg ? "Veg" : "Non-Veg"}) × ${item.qty} = ₹${item.price * item.qty}`),
+                        `--------------------------------`,
+                        `Subtotal: ₹${subtotal}`,
+                        `GST (5%): ₹${gst}`,
+                        `*Total Payable: ₹${total}*`,
+                        `--------------------------------`,
+                        `Please confirm my order!`
+                    ].filter(Boolean);
+
+                    const waUrl = `https://wa.me/${BISTRO_CONFIG.whatsappNumber}?text=${encodeURIComponent(lines.join("\n"))}`;
+                    window.open(waUrl, "_blank", "noopener,noreferrer");
+                });
+
+                // Hero Quick Table Widget -> Pre-fills Main Reservation Form & Scrolls Smoothly
+                document.getElementById("quick-availability-form").addEventListener("submit", (e) => {
+                    e.preventDefault();
+                    const date = document.getElementById("quick-date").value;
+                    const time = document.getElementById("quick-time").value;
+                    const guests = document.getElementById("quick-guests").value;
+                    const zone = document.getElementById("quick-zone").value;
+
+                    appState.drafts = { ...appState.drafts, vipDate: date, vipTime: time, vipGuests: guests, vipZone: zone };
+                    saveDrafts();
+
+                    document.getElementById("vip-date").value = date;
+                    document.getElementById("vip-time").value = time;
+                    document.getElementById("vip-guests").value = guests;
+                    document.getElementById("vip-zone").value = zone;
+
+                    document.getElementById("vip-table").scrollIntoView({ behavior: "smooth" });
+                    setTimeout(() => document.getElementById("vip-name").focus(), 450);
+                    showToast("Table preferences applied below");
+                });
+
+                // Menu Search & Veg Filter
+                document.getElementById("bar-search-input").addEventListener("input", (e) => {
+                    appState.barSearch = e.target.value;
+                    renderBarMenu();
+                });
+
+                const vegBtn = document.getElementById("bar-veg-toggle");
+                vegBtn.addEventListener("click", () => {
+                    appState.barVegOnly = !appState.barVegOnly;
+                    vegBtn.classList.toggle("border-emerald-500", appState.barVegOnly);
+                    vegBtn.classList.toggle("text-emerald-400", appState.barVegOnly);
+                    renderBarMenu();
+                });
+
+                // Rooftop / Bistro Table Reservation Form Submit
+                document.getElementById("vip-table-form").addEventListener("submit", (e) => {
+                    e.preventDefault();
+                    const name = document.getElementById("vip-name").value.trim();
+                    const phone = document.getElementById("vip-phone").value.trim();
+                    const date = document.getElementById("vip-date").value;
+                    const time = document.getElementById("vip-time").value;
+                    const guests = document.getElementById("vip-guests").value;
+                    const zone = document.getElementById("vip-zone").value;
+                    const occasion = document.getElementById("vip-occasion").value;
+                    const notes = document.getElementById("vip-notes").value.trim();
+
+                    appState.drafts = {
+                        ...appState.drafts,
+                        vipName: name,
+                        vipPhone: phone,
+                        vipDate: date,
+                        vipTime: time,
+                        vipGuests: guests,
+                        vipZone: zone
+                    };
+                    saveDrafts();
+
+                    const passId = "TTB-" + Math.floor(1000 + Math.random() * 9000);
+                    document.getElementById("vip-pass-id").textContent = passId;
+
+                    document.getElementById("vip-summary-box").innerHTML = `
+                        <div class="flex justify-between"><span>Host Name:</span><span class="font-semibold text-ivory">${name}</span></div>
+                        <div class="flex justify-between"><span>Date & Slot:</span><span class="font-semibold text-champagne">${date} • ${time}</span></div>
+                        <div class="flex justify-between"><span>Party Size:</span><span class="font-semibold text-ivory">${guests}</span></div>
+                        <div class="flex justify-between"><span>Seating Zone:</span><span class="font-semibold text-ivory">${zone}</span></div>
+                        <div class="flex justify-between"><span>Occasion:</span><span class="font-semibold text-ivory">${occasion}</span></div>
+                        ${notes ? `<div class="pt-1 border-t border-champagne/10"><span>Notes:</span> <span class="text-ivory">${notes}</span></div>` : ""}
+                    `;
+
+                    const waMsg = [
+                        `*TABLE RESERVATION — ${BISTRO_CONFIG.propertyName.toUpperCase()}*`,
+                        `Pass ID: *${passId}*`,
+                        `--------------------------------`,
+                        `Guest: ${name}`,
+                        `Phone: ${phone}`,
+                        `Date: ${date}`,
+                        `Slot: ${time}`,
+                        `Party Size: ${guests}`,
+                        `Seating Zone: ${zone}`,
+                        `Occasion: ${occasion}`,
+                        notes ? `Special Request: ${notes}` : null,
+                        `--------------------------------`,
+                        `Kindly confirm our table reservation.`
+                    ].filter(Boolean).join("\n");
+
+                    document.getElementById("vip-wa-dispatch").href =
+                        `https://wa.me/${BISTRO_CONFIG.whatsappNumber}?text=${encodeURIComponent(waMsg)}`;
+
+                    const vipModal = document.getElementById("vip-confirm-modal");
+                    vipModal.classList.remove("hidden");
+                    vipModal.classList.add("flex");
+                });
+
+                document.getElementById("close-vip-modal").addEventListener("click", () => {
+                    const vipModal = document.getElementById("vip-confirm-modal");
+                    vipModal.classList.add("hidden");
+                    vipModal.classList.remove("flex");
+                });
+            } catch (err) {
+                console.error("Initialization error:", err);
+            }
+        }
+
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", initApp);
+        } else {
+            initApp();
+        }
+    </script>
+</body>
+</html>
+```
